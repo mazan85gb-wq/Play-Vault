@@ -1,0 +1,8 @@
+{
+  "name": "PlayVault",
+  "description": "A modern, responsive Android App Store and Gaming Hub for discovering, reviewing, downloading, and publishing mobile apps and games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
